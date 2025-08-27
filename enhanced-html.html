@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>plp enhanced-html</title>
+</head>
+<body>
+    <section class="listing">
+        <h2>First section is about List and Examples of List</h2>
+        <p style="font-weight: bold"> This is about order list </p>
+        <ol>
+            <li>Item one</li>
+            <li>Item two</li>
+            <li>Item  three</li>
+        </ol>
+        <ol type="A">
+            <li>Item one</li>
+            <li>Item two</li>
+            <li>Item  three</li>
+        </ol>
+        <p style="font-weight: bold;"> This is about unordered list </p>
+        <ul>
+            <li>Vegetables</li>
+            <li>Tomatoes</li>
+            <li>Potatoes</li> 
+        </ul>
+        <ul type="disc">
+            <li>Irish Potatoes</li>
+            <li>Sweet Potatoes</li>
+            <li>Water lettuce</li>
+        </ul>
+
+        <h3> This part is about Definition list and Nested list </h3>
+        <p> Definition list </p>
+        <dl>
+            <dt>PLP</dt>
+            <dd>Power Learn Project</dd>
+            <dt>W3S</dt>
+            <dd>World Wide Web School</dd>
+        <dl>
+        <p>This is About Nested List </p>
+        <ul>
+            <li>Vegetables
+                <ul>Spinach</ul>
+                <ul> Ugwu </ul>
+                <ul> Water leaf </ul>
+            </li>
+            <li> Fruits
+                <ul> Pawpaw</ul>
+                <ul> Orange </ul>
+                <ul> Pineapple </ul>
+            </li>
+                
+    </section>
+
+    
+    <section class="medium">
+        <h2>This Section is about Media | Image | Audio | Video | </h2>
+        <p>
+            <img src="https://www.aeromotus.com/wp-content/uploads/2019/08/fdafb1961c96d55358043cec86052271.png" alt="DJI Drones" width="300" height="200">
+        </p>
+        <p>
+            <audio controls>
+                <source src="https://files.ceenaija.com/wp-content/uploads/music/2022/12/Festizie_-_Song_of_Praise_CeeNaija.com_.mp3" type="audio/mpeg">
+                Yeah enjoy the music
+            </audio>
+        </p>
+        <p>
+            <video width="320" height="240" controls autoplay>
+                <source src="https://file-examples.com/wp-content/storage/2017/04/file_example_MP4_480_1_5MG.mp4" type="video/mp4">
+                Your way to go.
+            </video>
+        </p>
+        <p>
+            <canvas id="myCanvas" width="200" height="100" style="border:1px solid #000000;">
+                Your browser does not support the HTML5 canvas tag.
+
+            </canvas>
+    </section>
+    <section class="forming">
+        <h2>This Section is about Form and form attributes (Placeholder, required, 
+            autocomplete and readonly</h2>
+        <form action="#" method="post">
+            <label for="fname">First name:</label><br>
+            <input type="text" id="fname" name="fname" placeholder="Enter your first name" required><br><br>
+            <label for="lname">Last name:</label><br>
+            <input type="text" id="lname" name="lname" placeholder="Enter your last name" required><br><br>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required autocomplete="off"><br><br>
+            <label for="phone">Phone Number:</label><br>
+            <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required><br><br>
+            <label for="address">Address:</label><br>
+            <input type="text" id="address" name="address" placeholder="Enter your address" required readonly value="123 Main St, City, Gwags"><br><br>
+            <label for="zip">Zip Code:</label><br>
+            <input type="text" id="zip" name="zip" placeholder="Enter your zip code" required pattern="[0-9]{5}"><br><br>
+            <label for ="country">Country:</label><br>
+            <select id="country" name="country" required>
+                <option value="Nigeria">Nigeria</option>
+                <option value="Ghana">Ghana</option>
+                <option value="Kenya">Kenya</option>
+                <option value="South Africa">South Africa</option>
+            </select><br><br>
+            <label for="bio">Short Bio:</label><br>
+            <textarea id="bio" name="bio" placeholder="Tell us about yourself" required></textarea><br><br>
+            <input type="submit" value="Submit">
+
+        </form>
+        
+    </section>
+
+    <section>
+        <h2>This Section is about table</h2>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Firstname</th>
+                    <th>Lastname</th>
+                    <th>Age</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Peter</td>
+                    <td>Bitrus</td>
+                    <td>41</td>
+                </tr>
+                <tr>
+                    <td>Tope</td>
+                    <td>Martins</td>
+                    <td>40</td>
+                </tr>
+                <tr>
+                    <td>Joe</td>
+                    <td>Dammy</td>
+                    <td>39</td>
+                </tr>
+            </tbody>
+        </table>    
+    </section>
+
+    <h2>Thank You</h2>
+
+</body>
+</html>
